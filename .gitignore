@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.so
+.DS_Store
+.idea/
+.vscode/
+.venv/
+venv/
+env/
+dist/
+build/
+*.egg-info/
+
+# Local ComfyUI content must not be committed.
+input/
+output/
+temp/
+workflows/
+dm_canvas_avatars/
+avatars.json
+*.log
